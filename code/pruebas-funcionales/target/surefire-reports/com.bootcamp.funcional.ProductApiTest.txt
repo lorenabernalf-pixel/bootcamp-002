@@ -1,0 +1,13 @@
+-------------------------------------------------------------------------------
+Test set: com.bootcamp.funcional.ProductApiTest
+-------------------------------------------------------------------------------
+Tests run: 1, Failures: 1, Errors: 0, Skipped: 0, Time elapsed: 4.464 s <<< FAILURE! -- in com.bootcamp.funcional.ProductApiTest
+com.bootcamp.funcional.ProductApiTest -- Time elapsed: 4.464 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: 
+No se pudo iniciar sesión en Authelia (HTTP 401): {"status":"KO","message":"Authentication failed. Check your credentials."}
+Revisa LAB_USER/LAB_PASSWORD. Ojo: varios intentos fallidos bloquean al usuario unos minutos (regulation de Authelia).
+	at com.bootcamp.funcional.Laboratorio.autenticado(Laboratorio.java:55)
+	at com.bootcamp.funcional.ProductApiTest.iniciarSesion(ProductApiTest.java:61)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+
